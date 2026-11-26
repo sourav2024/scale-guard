@@ -123,3 +123,7 @@ Things that help just as much and cost nothing: starring the repo, filing a good
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Design notes
+
+Architecture diagram, request flow, design trade-offs and known limitations: [docs/DESIGN-NOTES.md](docs/DESIGN-NOTES.md).
